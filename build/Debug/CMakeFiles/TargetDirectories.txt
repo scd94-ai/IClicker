@@ -1,0 +1,3 @@
+/Users/mdyer/Documents/VScode_projects/IClicker_Final/build/Debug/CMakeFiles/IClicker.dir
+/Users/mdyer/Documents/VScode_projects/IClicker_Final/build/Debug/CMakeFiles/edit_cache.dir
+/Users/mdyer/Documents/VScode_projects/IClicker_Final/build/Debug/CMakeFiles/rebuild_cache.dir
