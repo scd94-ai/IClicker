@@ -21,7 +21,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "debug.h"
+#include <stdio.h>
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -103,8 +104,26 @@ int main(void)
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
+  uint8_t status;
+
+  char msg[100];
   while (1)
   {
+    HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_14);
+    HAL_Delay(100);
+
+    REG_Write(0x00, 0x01, &status);
+
+    int msg_length = snprintf(msg, sizeof(msg), "Status is 0x%02X\r\n", status);
+
+    if (msg_length > 0)
+    {
+        UART_Transmit(msg, msg_length);
+    }
+
+    HAL_Delay(100);
+
+
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

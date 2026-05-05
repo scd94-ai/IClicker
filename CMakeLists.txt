@@ -1,11 +1,13 @@
 # Template CMakeLists.txt configuration for STM32 MCUS
-#cmake -S . -B build -G Ninja  -DCMAKE_TOOLCHAIN_FILE=cmake/gcc-arm-none-eabi.cmake  -DCMAKE_BUILD_TYPE=Release
+#cmake -S . -B build -G Ninja  -DCMAKE_TOOLCHAIN_FILE=cmake/gcc-arm-none-eabi.cmake  -DCMAKE_BUILD_TYPE=Debug
 #cmake --build build
 
 # 
 cmake_minimum_required(VERSION 3.12)
 # ##############################################################################
 # Edit your MCU information up to the next border
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 project(IClicker)
 set(PROJECT_DIR ${CMAKE_CURRENT_SOURCE_DIR}/PROJECT)
 

@@ -53,270 +53,336 @@ build CMakeFiles/IClicker.dir/Core/Src/main.c.obj: C_COMPILER__IClicker_unscanne
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Core/Src/main.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Core/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Src/stm32f0xx_hal_msp.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Core/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Src/stm32f0xx_it.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Core/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Core/Src/syscalls.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Src/syscalls.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Core/Src/syscalls.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Core/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Src/sysmem.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Core/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Src/system_stm32f0xx.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Core/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj: C_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj.d
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
+
+build CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj: CXX_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT/debug.cpp || cmake_object_order_depends_target_IClicker
+  CONFIG = Debug
+  DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj.d
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fno-rtti -fno-exceptions -fno-threadsafe-statics -O0 -g3 -std=gnu++20 -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Wno-volatile -Wold-style-cast -Wuseless-cast -Wsuggest-override -Og -g3 -ggdb
+  INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
+  OBJECT_DIR = CMakeFiles/IClicker.dir
+  OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/PROJECT
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 build CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj: ASM_COMPILER__IClicker_unscanned_Debug /Users/mdyer/Documents/VScode_projects/IClicker_Final/cmake/startup_stm32f042x6.s || cmake_object_order_depends_target_IClicker
   CONFIG = Debug
   DEFINES = -DSTM32F042x6 -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj.d
-  FLAGS = -mcpu=cortex-m0  -x assembler-with-cpp -MMD -MP -g -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -x assembler-with-cpp -MMD -MP -g -mcpu=cortex-m0 -mthumb -Wall -Wextra -Wpedantic -Wno-unused-parameter -Og -g3 -ggdb
   INCLUDES = -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Core/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/Drivers/CMSIS/Include -I/Users/mdyer/Documents/VScode_projects/IClicker_Final -I/Users/mdyer/Documents/VScode_projects/IClicker_Final/PROJECT
   OBJECT_DIR = CMakeFiles/IClicker.dir
   OBJECT_FILE_DIR = CMakeFiles/IClicker.dir/cmake
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 
@@ -327,15 +393,16 @@ build CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj: ASM_COMPILER__ICl
 #############################################
 # Link the executable IClicker.elf
 
-build IClicker.elf: C_EXECUTABLE_LINKER__IClicker_Debug CMakeFiles/IClicker.dir/Core/Src/main.c.obj CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj CMakeFiles/IClicker.dir/Core/Src/syscalls.c.obj CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+build IClicker.elf: CXX_EXECUTABLE_LINKER__IClicker_Debug CMakeFiles/IClicker.dir/Core/Src/main.c.obj CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj CMakeFiles/IClicker.dir/Core/Src/syscalls.c.obj CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c.obj CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
   CONFIG = Debug
-  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -O0 -g3
+  FLAGS = -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -mcpu=cortex-m0  -Wall -fdata-sections -ffunction-sections -fno-rtti -fno-exceptions -fno-threadsafe-statics -O0 -g3
   LINK_FLAGS = -mcpu=cortex-m0  --specs=nano.specs -Wl,-Map=IClicker.map -Wl,--gc-sections -Wl,--print-memory-usage -T/Users/mdyer/Documents/VScode_projects/IClicker_Final/cmake/STM32F042XX_FLASH.ld -mcpu=cortex-m0 -mthumb -Wl,-Map=IClicker.map --specs=nosys.specs -Wl,--start-group -lc -lm -lstdc++ -Wl,--end-group -Wl,--print-memory-usage
   OBJECT_DIR = CMakeFiles/IClicker.dir
   POST_BUILD = cd /Users/mdyer/Documents/VScode_projects/IClicker_Final/build && arm-none-eabi-size /Users/mdyer/Documents/VScode_projects/IClicker_Final/build/IClicker.elf && cd /Users/mdyer/Documents/VScode_projects/IClicker_Final/build && arm-none-eabi-objcopy -O ihex /Users/mdyer/Documents/VScode_projects/IClicker_Final/build/IClicker.elf IClicker.hex && arm-none-eabi-objcopy -O binary /Users/mdyer/Documents/VScode_projects/IClicker_Final/build/IClicker.elf IClicker.bin
   PRE_LINK = :
+  TARGET_COMPILE_PDB = CMakeFiles/IClicker.dir/
   TARGET_FILE = IClicker.elf
-  TARGET_PDB = IClicker.elf.dbg
+  TARGET_PDB = IClicker.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/IClicker.dir
 
 
@@ -384,14 +451,14 @@ build all: phony IClicker.elf
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja /Users/mdyer/Documents/VScode_projects/IClicker_Final/build/cmake_install.cmake: RERUN_CMAKE | /Users/mdyer/Documents/VScode_projects/IClicker_Final/CMakeLists.txt /Users/mdyer/Documents/VScode_projects/IClicker_Final/cmake/gcc-arm-none-eabi.cmake /opt/homebrew/share/cmake/Modules/CMakeASMInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-ASM.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeASMCompiler.cmake CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake
+build build.ninja /Users/mdyer/Documents/VScode_projects/IClicker_Final/build/cmake_install.cmake: RERUN_CMAKE | /Users/mdyer/Documents/VScode_projects/IClicker_Final/CMakeLists.txt /Users/mdyer/Documents/VScode_projects/IClicker_Final/cmake/gcc-arm-none-eabi.cmake /opt/homebrew/share/cmake/Modules/CMakeASMCompiler.cmake.in /opt/homebrew/share/cmake/Modules/CMakeASMInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCCompiler.cmake.in /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXCompiler.cmake.in /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeCompilerIdDetection.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineASMCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeNinjaFindMake.cmake /opt/homebrew/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake /opt/homebrew/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake /opt/homebrew/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake /opt/homebrew/share/cmake/Modules/CMakeSystem.cmake.in /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/CMakeTestASMCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeTestCompilerCommon.cmake /opt/homebrew/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake /opt/homebrew/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-ASM.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeInspectASMLinker.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake /opt/homebrew/share/cmake/Modules/Internal/FeatureTesting.cmake /opt/homebrew/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeASMCompiler.cmake CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /Users/mdyer/Documents/VScode_projects/IClicker_Final/CMakeLists.txt /Users/mdyer/Documents/VScode_projects/IClicker_Final/cmake/gcc-arm-none-eabi.cmake /opt/homebrew/share/cmake/Modules/CMakeASMInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-ASM.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeASMCompiler.cmake CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake: phony
+build /Users/mdyer/Documents/VScode_projects/IClicker_Final/CMakeLists.txt /Users/mdyer/Documents/VScode_projects/IClicker_Final/cmake/gcc-arm-none-eabi.cmake /opt/homebrew/share/cmake/Modules/CMakeASMCompiler.cmake.in /opt/homebrew/share/cmake/Modules/CMakeASMInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCCompiler.cmake.in /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXCompiler.cmake.in /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeCompilerIdDetection.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineASMCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake /opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeNinjaFindMake.cmake /opt/homebrew/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake /opt/homebrew/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake /opt/homebrew/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake /opt/homebrew/share/cmake/Modules/CMakeSystem.cmake.in /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/CMakeTestASMCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake /opt/homebrew/share/cmake/Modules/CMakeTestCompilerCommon.cmake /opt/homebrew/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake /opt/homebrew/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-ASM.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeInspectASMLinker.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake /opt/homebrew/share/cmake/Modules/Internal/FeatureTesting.cmake /opt/homebrew/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeASMCompiler.cmake CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake: phony
 
 
 #############################################

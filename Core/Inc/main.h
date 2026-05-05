@@ -31,7 +31,7 @@ extern "C" {
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include <stdint.h>
 /* USER CODE END Includes */
 
 /* Exported types ------------------------------------------------------------*/
@@ -65,7 +65,11 @@ void Error_Handler(void);
 #define LED_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
+extern SPI_HandleTypeDef hspi1;
 
+extern UART_HandleTypeDef huart1;
+
+extern PCD_HandleTypeDef hpcd_USB_FS;
 /* USER CODE END Private defines */
 
 #ifdef __cplusplus
