@@ -1373,6 +1373,8 @@ Discarded input sections
                 0x00000000       0xdc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
  .text.HAL_GPIO_ReadPin
                 0x00000000        0xe CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+ .text.HAL_GPIO_TogglePin
+                0x00000000       0x10 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
  .text.HAL_GPIO_LockPin
                 0x00000000       0x2c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
  .text.HAL_GPIO_EXTI_Callback
@@ -3629,7 +3631,7 @@ LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-no
                 0x08000000                g_pfnVectors
                 0x080000c0                        . = ALIGN (0x4)
 
-.text           0x080000c0     0x27c4
+.text           0x080000c0     0x2840
                 0x080000c0                        . = ALIGN (0x4)
  *(.text)
  .text          0x080000c0       0x14 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_shi.o)
@@ -3651,355 +3653,355 @@ LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-no
  .text.frame_dummy
                 0x08000260       0x24 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
  .text.MX_GPIO_Init
-                0x08000284       0x9c CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x08000284       0xa8 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .text.Error_Handler
-                0x08000320        0x4 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
-                0x08000320                Error_Handler
+                0x0800032c        0x4 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x0800032c                Error_Handler
  .text.MX_SPI1_Init
-                0x08000324       0x50 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x08000330       0x50 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .text.MX_USART1_UART_Init
-                0x08000374       0x38 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x08000380       0x38 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .text.MX_USB_PCD_Init
-                0x080003ac       0x30 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x080003b8       0x30 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .text.SystemClock_Config
-                0x080003dc       0x78 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
-                0x080003dc                SystemClock_Config
- .text.main     0x08000454       0x5c CMakeFiles/IClicker.dir/Core/Src/main.c.obj
-                0x08000454                main
+                0x080003e8       0x78 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x080003e8                SystemClock_Config
+ .text.main     0x08000460       0xb0 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x08000460                main
  .text.HAL_MspInit
-                0x080004b0       0x30 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
-                0x080004b0                HAL_MspInit
+                0x08000510       0x30 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+                0x08000510                HAL_MspInit
  .text.HAL_SPI_MspInit
-                0x080004e0       0x64 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
-                0x080004e0                HAL_SPI_MspInit
+                0x08000540       0x64 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+                0x08000540                HAL_SPI_MspInit
  .text.HAL_UART_MspInit
-                0x08000544       0x68 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
-                0x08000544                HAL_UART_MspInit
+                0x080005a4       0x68 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+                0x080005a4                HAL_UART_MspInit
  .text.HAL_PCD_MspInit
-                0x080005ac       0x2c CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
-                0x080005ac                HAL_PCD_MspInit
+                0x0800060c       0x2c CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+                0x0800060c                HAL_PCD_MspInit
  .text.NMI_Handler
-                0x080005d8        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
-                0x080005d8                NMI_Handler
+                0x08000638        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+                0x08000638                NMI_Handler
  .text.HardFault_Handler
-                0x080005da        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
-                0x080005da                HardFault_Handler
+                0x0800063a        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+                0x0800063a                HardFault_Handler
  .text.SVC_Handler
-                0x080005dc        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
-                0x080005dc                SVC_Handler
+                0x0800063c        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+                0x0800063c                SVC_Handler
  .text.PendSV_Handler
-                0x080005de        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
-                0x080005de                PendSV_Handler
+                0x0800063e        0x2 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+                0x0800063e                PendSV_Handler
  .text.SysTick_Handler
-                0x080005e0        0x8 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
-                0x080005e0                SysTick_Handler
- .text._sbrk    0x080005e8       0x48 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
-                0x080005e8                _sbrk
+                0x08000640        0x8 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+                0x08000640                SysTick_Handler
+ .text._sbrk    0x08000648       0x48 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
+                0x08000648                _sbrk
  .text.SystemInit
-                0x08000630        0x2 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
-                0x08000630                SystemInit
- *fill*         0x08000632        0x2 
+                0x08000690        0x2 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+                0x08000690                SystemInit
+ *fill*         0x08000692        0x2 
  .text.HAL_InitTick
-                0x08000634       0x50 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
-                0x08000634                HAL_InitTick
+                0x08000694       0x50 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+                0x08000694                HAL_InitTick
  .text.HAL_Init
-                0x08000684       0x20 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
-                0x08000684                HAL_Init
+                0x080006e4       0x20 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+                0x080006e4                HAL_Init
  .text.HAL_IncTick
-                0x080006a4       0x18 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
-                0x080006a4                HAL_IncTick
+                0x08000704       0x18 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+                0x08000704                HAL_IncTick
  .text.HAL_GetTick
-                0x080006bc        0xc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
-                0x080006bc                HAL_GetTick
+                0x0800071c        0xc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+                0x0800071c                HAL_GetTick
  .text.HAL_Delay
-                0x080006c8       0x24 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
-                0x080006c8                HAL_Delay
+                0x08000728       0x24 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+                0x08000728                HAL_Delay
  .text.__NVIC_SetPriority
-                0x080006ec       0x68 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+                0x0800074c       0x68 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
  .text.SysTick_Config
-                0x08000754       0x38 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+                0x080007b4       0x38 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriority
-                0x0800078c        0x8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
-                0x0800078c                HAL_NVIC_SetPriority
+                0x080007ec        0x8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+                0x080007ec                HAL_NVIC_SetPriority
  .text.HAL_SYSTICK_Config
-                0x08000794        0x8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
-                0x08000794                HAL_SYSTICK_Config
+                0x080007f4        0x8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+                0x080007f4                HAL_SYSTICK_Config
  .text.HAL_GPIO_Init
-                0x0800079c      0x17c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
-                0x0800079c                HAL_GPIO_Init
+                0x080007fc      0x17c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+                0x080007fc                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x08000918        0xc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
-                0x08000918                HAL_GPIO_WritePin
- .text.HAL_GPIO_TogglePin
-                0x08000924       0x10 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
-                0x08000924                HAL_GPIO_TogglePin
+                0x08000978        0xc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+                0x08000978                HAL_GPIO_WritePin
  .text.HAL_PCD_Init
-                0x08000934       0xc0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
-                0x08000934                HAL_PCD_Init
+                0x08000984       0xc0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
+                0x08000984                HAL_PCD_Init
  .text.HAL_PCDEx_ActivateLPM
-                0x080009f4       0x2a CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
-                0x080009f4                HAL_PCDEx_ActivateLPM
- *fill*         0x08000a1e        0x2 
+                0x08000a44       0x2a CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
+                0x08000a44                HAL_PCDEx_ActivateLPM
+ *fill*         0x08000a6e        0x2 
  .text.HAL_RCC_OscConfig
-                0x08000a20      0x548 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
-                0x08000a20                HAL_RCC_OscConfig
+                0x08000a70      0x548 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x08000a70                HAL_RCC_OscConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08000f68       0x84 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
-                0x08000f68                HAL_RCC_GetSysClockFreq
+                0x08000fb8       0x84 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x08000fb8                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_ClockConfig
-                0x08000fec      0x144 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
-                0x08000fec                HAL_RCC_ClockConfig
+                0x0800103c      0x144 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x0800103c                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetHCLKFreq
-                0x08001130        0xc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
-                0x08001130                HAL_RCC_GetHCLKFreq
+                0x08001180        0xc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x08001180                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x0800113c       0x20 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
-                0x0800113c                HAL_RCC_GetPCLK1Freq
+                0x0800118c       0x20 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x0800118c                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCCEx_PeriphCLKConfig
-                0x0800115c      0x150 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
-                0x0800115c                HAL_RCCEx_PeriphCLKConfig
+                0x080011ac      0x150 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
+                0x080011ac                HAL_RCCEx_PeriphCLKConfig
  .text.SPI_WaitFlagStateUntilTimeout
-                0x080012ac       0xdc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+                0x080012fc       0xdc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
  .text.SPI_WaitFifoStateUntilTimeout
-                0x08001388      0x104 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+                0x080013d8      0x104 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
  .text.SPI_EndRxTxTransaction
-                0x0800148c       0x68 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+                0x080014dc       0x68 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
  .text.HAL_SPI_Init
-                0x080014f4      0x114 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
-                0x080014f4                HAL_SPI_Init
+                0x08001544      0x114 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+                0x08001544                HAL_SPI_Init
  .text.HAL_SPI_TransmitReceive
-                0x08001608      0x270 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
-                0x08001608                HAL_SPI_TransmitReceive
+                0x08001658      0x270 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+                0x08001658                HAL_SPI_TransmitReceive
  .text.UART_EndRxTransfer
-                0x08001878       0x60 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x080018c8       0x60 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
  .text.UART_SetConfig
-                0x080018d8      0x164 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
-                0x080018d8                UART_SetConfig
+                0x08001928      0x164 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x08001928                UART_SetConfig
  .text.UART_AdvFeatureConfig
-                0x08001a3c       0xe0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
-                0x08001a3c                UART_AdvFeatureConfig
+                0x08001a8c       0xe0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x08001a8c                UART_AdvFeatureConfig
  .text.UART_WaitOnFlagUntilTimeout
-                0x08001b1c       0x94 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
-                0x08001b1c                UART_WaitOnFlagUntilTimeout
+                0x08001b6c       0x94 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x08001b6c                UART_WaitOnFlagUntilTimeout
  .text.HAL_UART_Transmit
-                0x08001bb0       0xe4 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
-                0x08001bb0                HAL_UART_Transmit
+                0x08001c00       0xe4 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x08001c00                HAL_UART_Transmit
  .text.UART_CheckIdleState
-                0x08001c94       0xd0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
-                0x08001c94                UART_CheckIdleState
+                0x08001ce4       0xd0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x08001ce4                UART_CheckIdleState
  .text.HAL_UART_Init
-                0x08001d64       0x6c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
-                0x08001d64                HAL_UART_Init
+                0x08001db4       0x6c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x08001db4                HAL_UART_Init
  .text.USB_DisableGlobalInt
-                0x08001dd0       0x14 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
-                0x08001dd0                USB_DisableGlobalInt
+                0x08001e20       0x14 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+                0x08001e20                USB_DisableGlobalInt
  .text.USB_DevInit
-                0x08001de4       0x1e CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
-                0x08001de4                USB_DevInit
- *fill*         0x08001e02        0x2 
+                0x08001e34       0x1e CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+                0x08001e34                USB_DevInit
+ *fill*         0x08001e52        0x2 
  .text._Z9CSN_Resetv
-                0x08001e04       0x14 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
-                0x08001e04                CSN_Reset()
+                0x08001e54       0x14 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x08001e54                CSN_Reset()
  .text._Z7CSN_Setv
-                0x08001e18       0x14 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
-                0x08001e18                CSN_Set()
+                0x08001e68       0x14 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x08001e68                CSN_Set()
  .text.SPI_TransmitReceive
-                0x08001e2c       0x30 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
-                0x08001e2c                SPI_TransmitReceive
+                0x08001e7c       0x38 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x08001e7c                SPI_TransmitReceive
  .text.REG_Write
-                0x08001e5c       0x26 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
-                0x08001e5c                REG_Write
- *fill*         0x08001e82        0x2 
+                0x08001eb4       0x26 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x08001eb4                REG_Write
+ .text.REG_Read
+                0x08001eda       0x24 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x08001eda                REG_Read
+ *fill*         0x08001efe        0x2 
  .text.UART_Transmit
-                0x08001e84       0x18 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
-                0x08001e84                UART_Transmit
+                0x08001f00       0x18 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x08001f00                UART_Transmit
  .text.Reset_Handler
-                0x08001e9c       0x80 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
-                0x08001e9c                Reset_Handler
+                0x08001f18       0x80 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+                0x08001f18                Reset_Handler
  .text.Default_Handler
-                0x08001f1c        0x2 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
-                0x08001f1c                TIM1_BRK_UP_TRG_COM_IRQHandler
-                0x08001f1c                TSC_IRQHandler
-                0x08001f1c                I2C1_IRQHandler
-                0x08001f1c                RCC_CRS_IRQHandler
-                0x08001f1c                SPI1_IRQHandler
-                0x08001f1c                EXTI2_3_IRQHandler
-                0x08001f1c                ADC1_IRQHandler
-                0x08001f1c                TIM17_IRQHandler
-                0x08001f1c                CEC_CAN_IRQHandler
-                0x08001f1c                RTC_IRQHandler
-                0x08001f1c                PVD_VDDIO2_IRQHandler
-                0x08001f1c                TIM16_IRQHandler
-                0x08001f1c                TIM3_IRQHandler
-                0x08001f1c                EXTI4_15_IRQHandler
-                0x08001f1c                DMA1_Channel1_IRQHandler
-                0x08001f1c                Default_Handler
-                0x08001f1c                TIM14_IRQHandler
-                0x08001f1c                DMA1_Channel4_5_IRQHandler
-                0x08001f1c                EXTI0_1_IRQHandler
-                0x08001f1c                USB_IRQHandler
-                0x08001f1c                SPI2_IRQHandler
-                0x08001f1c                WWDG_IRQHandler
-                0x08001f1c                TIM2_IRQHandler
-                0x08001f1c                DMA1_Channel2_3_IRQHandler
-                0x08001f1c                USART2_IRQHandler
-                0x08001f1c                FLASH_IRQHandler
-                0x08001f1c                USART1_IRQHandler
-                0x08001f1c                TIM1_CC_IRQHandler
- *fill*         0x08001f1e        0x2 
+                0x08001f98        0x2 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+                0x08001f98                TIM1_BRK_UP_TRG_COM_IRQHandler
+                0x08001f98                TSC_IRQHandler
+                0x08001f98                I2C1_IRQHandler
+                0x08001f98                RCC_CRS_IRQHandler
+                0x08001f98                SPI1_IRQHandler
+                0x08001f98                EXTI2_3_IRQHandler
+                0x08001f98                ADC1_IRQHandler
+                0x08001f98                TIM17_IRQHandler
+                0x08001f98                CEC_CAN_IRQHandler
+                0x08001f98                RTC_IRQHandler
+                0x08001f98                PVD_VDDIO2_IRQHandler
+                0x08001f98                TIM16_IRQHandler
+                0x08001f98                TIM3_IRQHandler
+                0x08001f98                EXTI4_15_IRQHandler
+                0x08001f98                DMA1_Channel1_IRQHandler
+                0x08001f98                Default_Handler
+                0x08001f98                TIM14_IRQHandler
+                0x08001f98                DMA1_Channel4_5_IRQHandler
+                0x08001f98                EXTI0_1_IRQHandler
+                0x08001f98                USB_IRQHandler
+                0x08001f98                SPI2_IRQHandler
+                0x08001f98                WWDG_IRQHandler
+                0x08001f98                TIM2_IRQHandler
+                0x08001f98                DMA1_Channel2_3_IRQHandler
+                0x08001f98                USART2_IRQHandler
+                0x08001f98                FLASH_IRQHandler
+                0x08001f98                USART1_IRQHandler
+                0x08001f98                TIM1_CC_IRQHandler
+ *fill*         0x08001f9a        0x2 
  .text.snprintf
-                0x08001f20       0x64 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-snprintf.o)
-                0x08001f20                snprintf
-                0x08001f20                sniprintf
- .text.memset   0x08001f84       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memset.o)
-                0x08001f84                memset
- .text.__errno  0x08001f94        0xc /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-errno.o)
-                0x08001f94                __errno
+                0x08001f9c       0x64 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-snprintf.o)
+                0x08001f9c                snprintf
+                0x08001f9c                sniprintf
+ .text.memset   0x08002000       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memset.o)
+                0x08002000                memset
+ .text.__errno  0x08002010        0xc /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-errno.o)
+                0x08002010                __errno
  .text.__libc_init_array
-                0x08001fa0       0x48 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-init.o)
-                0x08001fa0                __libc_init_array
+                0x0800201c       0x48 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-init.o)
+                0x0800201c                __libc_init_array
  .text.__retarget_lock_acquire_recursive
-                0x08001fe8        0x2 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lock.o)
-                0x08001fe8                __retarget_lock_acquire_recursive
+                0x08002064        0x2 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lock.o)
+                0x08002064                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x08001fea        0x2 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lock.o)
-                0x08001fea                __retarget_lock_release_recursive
+                0x08002066        0x2 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lock.o)
+                0x08002066                __retarget_lock_release_recursive
  .text.__ssputs_r
-                0x08001fec       0xc8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
-                0x08001fec                __ssputs_r
+                0x08002068       0xc8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
+                0x08002068                __ssputs_r
  .text._svfprintf_r
-                0x080020b4      0x1e8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
-                0x080020b4                _svfprintf_r
-                0x080020b4                _svfiprintf_r
+                0x08002130      0x1e8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
+                0x08002130                _svfprintf_r
+                0x08002130                _svfiprintf_r
  .text.sbrk_aligned
-                0x0800229c       0x44 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)
+                0x08002318       0x44 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)
  .text._malloc_r
-                0x080022e0      0x100 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)
-                0x080022e0                _malloc_r
+                0x0800235c      0x100 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)
+                0x0800235c                _malloc_r
  .text._printf_common
-                0x080023e0       0xde /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x080023e0                _printf_common
- *fill*         0x080024be        0x2 
+                0x0800245c       0xde /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800245c                _printf_common
+ *fill*         0x0800253a        0x2 
  .text._printf_i
-                0x080024c0      0x214 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x080024c0                _printf_i
+                0x0800253c      0x214 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800253c                _printf_i
  .text.__malloc_lock
-                0x080026d4       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)
-                0x080026d4                __malloc_lock
+                0x08002750       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)
+                0x08002750                __malloc_lock
  .text.__malloc_unlock
-                0x080026e4       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)
-                0x080026e4                __malloc_unlock
+                0x08002760       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)
+                0x08002760                __malloc_unlock
  .text._realloc_r
-                0x080026f4       0x60 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reallocr.o)
-                0x080026f4                _realloc_r
- .text.memmove  0x08002754       0x26 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memmove.o)
-                0x08002754                memmove
- *fill*         0x0800277a        0x2 
- .text._sbrk_r  0x0800277c       0x24 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-sbrkr.o)
-                0x0800277c                _sbrk_r
- .text.memchr   0x080027a0       0x16 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memchr-stub.o)
-                0x080027a0                memchr
- .text.memcpy   0x080027b6       0x12 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memcpy-stub.o)
-                0x080027b6                memcpy
- .text._free_r  0x080027c8       0x94 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-freer.o)
-                0x080027c8                _free_r
+                0x08002770       0x60 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reallocr.o)
+                0x08002770                _realloc_r
+ .text.memmove  0x080027d0       0x26 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memmove.o)
+                0x080027d0                memmove
+ *fill*         0x080027f6        0x2 
+ .text._sbrk_r  0x080027f8       0x24 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-sbrkr.o)
+                0x080027f8                _sbrk_r
+ .text.memchr   0x0800281c       0x16 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memchr-stub.o)
+                0x0800281c                memchr
+ .text.memcpy   0x08002832       0x12 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memcpy-stub.o)
+                0x08002832                memcpy
+ .text._free_r  0x08002844       0x94 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-freer.o)
+                0x08002844                _free_r
  .text._malloc_usable_size_r
-                0x0800285c       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-msizer.o)
-                0x0800285c                _malloc_usable_size_r
+                0x080028d8       0x10 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-msizer.o)
+                0x080028d8                _malloc_usable_size_r
  *(.glue_7)
- .glue_7        0x0800286c        0x0 linker stubs
+ .glue_7        0x080028e8        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800286c        0x0 linker stubs
+ .glue_7t       0x080028e8        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800286c        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
+ .eh_frame      0x080028e8        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
  *(.init)
- .init          0x0800286c        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crti.o
-                0x0800286c                _init
- .init          0x08002870        0x8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtn.o
+ .init          0x080028e8        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crti.o
+                0x080028e8                _init
+ .init          0x080028ec        0x8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtn.o
  *(.fini)
- .fini          0x08002878        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crti.o
-                0x08002878                _fini
- .fini          0x0800287c        0x8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtn.o
-                0x08002884                        . = ALIGN (0x4)
-                0x08002884                        _etext = .
+ .fini          0x080028f4        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crti.o
+                0x080028f4                _fini
+ .fini          0x080028f8        0x8 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtn.o
+                0x08002900                        . = ALIGN (0x4)
+                0x08002900                        _etext = .
 
-.vfp11_veneer   0x08002884        0x0
- .vfp11_veneer  0x08002884        0x0 linker stubs
+.vfp11_veneer   0x08002900        0x0
+ .vfp11_veneer  0x08002900        0x0 linker stubs
 
-.v4_bx          0x08002884        0x0
- .v4_bx         0x08002884        0x0 linker stubs
+.v4_bx          0x08002900        0x0
+ .v4_bx         0x08002900        0x0 linker stubs
 
-.iplt           0x08002884        0x0
- .iplt          0x08002884        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
+.iplt           0x08002900        0x0
+ .iplt          0x08002900        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
 
-.rodata         0x08002884       0x80
-                0x08002884                        . = ALIGN (0x4)
+.rodata         0x08002900       0xc4
+                0x08002900                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.main.str1.4
-                0x08002884       0x13 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
- *fill*         0x08002897        0x1 
+                0x08002900       0x56 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+ *fill*         0x08002956        0x2 
  .rodata.APBPrescTable
-                0x08002898        0x8 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
-                0x08002898                APBPrescTable
+                0x08002958        0x8 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+                0x08002958                APBPrescTable
  .rodata.AHBPrescTable
-                0x080028a0       0x10 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
-                0x080028a0                AHBPrescTable
+                0x08002960       0x10 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+                0x08002960                AHBPrescTable
  .rodata.aPredivFactorTable.0
-                0x080028b0       0x10 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x08002970       0x10 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
  .rodata.aPLLMULFactorTable.1
-                0x080028c0       0x10 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x08002980       0x10 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
  .rodata._svfprintf_r.str1.1
-                0x080028d0       0x33 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
+                0x08002990       0x33 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
                                  0x11 (size before relaxing)
  .rodata._printf_i.str1.1
-                0x08002903        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x080029c3        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
                                  0x22 (size before relaxing)
-                0x08002904                        . = ALIGN (0x4)
- *fill*         0x08002903        0x1 
+                0x080029c4                        . = ALIGN (0x4)
+ *fill*         0x080029c3        0x1 
 
-.ARM.extab      0x08002904        0x0
-                0x08002904                        . = ALIGN (0x4)
+.ARM.extab      0x080029c4        0x0
+                0x080029c4                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08002904                        . = ALIGN (0x4)
+                0x080029c4                        . = ALIGN (0x4)
 
-.ARM            0x08002904        0x0
-                0x08002904                        . = ALIGN (0x4)
-                0x08002904                        __exidx_start = .
+.ARM            0x080029c4        0x0
+                0x080029c4                        . = ALIGN (0x4)
+                0x080029c4                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08002904                        __exidx_end = .
-                0x08002904                        . = ALIGN (0x4)
+                0x080029c4                        __exidx_end = .
+                0x080029c4                        . = ALIGN (0x4)
 
-.preinit_array  0x08002904        0x0
-                0x08002904                        . = ALIGN (0x4)
-                0x08002904                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080029c4        0x0
+                0x080029c4                        . = ALIGN (0x4)
+                0x080029c4                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08002904                        PROVIDE (__preinit_array_end = .)
-                0x08002904                        . = ALIGN (0x4)
+                0x080029c4                        PROVIDE (__preinit_array_end = .)
+                0x080029c4                        . = ALIGN (0x4)
 
-.init_array     0x08002904        0x4
-                0x08002904                        . = ALIGN (0x4)
-                0x08002904                        PROVIDE (__init_array_start = .)
+.init_array     0x080029c4        0x4
+                0x080029c4                        . = ALIGN (0x4)
+                0x080029c4                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08002904        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
-                0x08002908                        PROVIDE (__init_array_end = .)
-                0x08002908                        . = ALIGN (0x4)
+ .init_array    0x080029c4        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
+                0x080029c8                        PROVIDE (__init_array_end = .)
+                0x080029c8                        . = ALIGN (0x4)
 
-.fini_array     0x08002908        0x4
-                0x08002908                        . = ALIGN (0x4)
+.fini_array     0x080029c8        0x4
+                0x080029c8                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08002908        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
+ .fini_array    0x080029c8        0x4 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x0800290c                        . = ALIGN (0x4)
-                0x0800290c                        _sidata = LOADADDR (.data)
+                0x080029cc                        . = ALIGN (0x4)
+                0x080029cc                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x0800290c        0x0
- .rel.iplt      0x0800290c        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
+.rel.dyn        0x080029cc        0x0
+ .rel.iplt      0x080029cc        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
 
-.data           0x20000000       0x5c load address 0x0800290c
+.data           0x20000000       0x5c load address 0x080029cc
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -4025,16 +4027,16 @@ LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-no
                 0x2000005c                        . = ALIGN (0x4)
 
 .tm_clone_table
-                0x2000005c        0x0 load address 0x08002968
+                0x2000005c        0x0 load address 0x08002a28
  .tm_clone_table
                 0x2000005c        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
  .tm_clone_table
                 0x2000005c        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtend.o
 
-.igot.plt       0x2000005c        0x0 load address 0x08002968
+.igot.plt       0x2000005c        0x0 load address 0x08002a28
  .igot.plt      0x2000005c        0x0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/crtbegin.o
 
-.tdata          0x2000005c        0x0 load address 0x08002968
+.tdata          0x2000005c        0x0 load address 0x08002a28
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000005c                        . = ALIGN (0x4)
                 0x2000005c                        _edata = .
@@ -4051,7 +4053,7 @@ LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-no
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000005c        0x0 load address 0x08002968
+.tbss           0x2000005c        0x0 load address 0x08002a28
                 0x2000005c                        _sbss = .
                 0x2000005c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -4068,7 +4070,7 @@ LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-no
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000005c      0x534 load address 0x08002968
+.bss            0x2000005c      0x534 load address 0x08002a28
  *(.bss)
  *(.bss*)
  .bss.completed.1
@@ -4110,7 +4112,7 @@ LOAD /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-no
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20000590      0x600 load address 0x08002968
+                0x20000590      0x600 load address 0x08002a28
                 0x20000590                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
                 0x20000590                        PROVIDE (_end = .)
@@ -4250,26 +4252,26 @@ LOAD linker stubs
  .comment       0x00000045        0x0 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
                                  0x46 (size before relaxing)
 
-.debug_info     0x00000000    0x10cf7
- .debug_info    0x00000000     0x1743 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
- .debug_info    0x00001743     0x11c0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
- .debug_info    0x00002903       0xe1 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
- .debug_info    0x000029e4      0x17f CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
- .debug_info    0x00002b63      0x27a CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
- .debug_info    0x00002ddd      0x744 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
- .debug_info    0x00003521      0x7eb CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
- .debug_info    0x00003d0c      0x5ea CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
- .debug_info    0x000042f6     0x1ba7 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
- .debug_info    0x00005e9d      0x977 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
- .debug_info    0x00006814      0xa6f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
- .debug_info    0x00007283      0x6ee CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
- .debug_info    0x00007971     0x208e CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
- .debug_info    0x000099ff     0x4c7c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
- .debug_info    0x0000e67b     0x199b CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
- .debug_info    0x00010016      0xcb1 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
- .debug_info    0x00010cc7       0x30 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+.debug_info     0x00000000    0x10e73
+ .debug_info    0x00000000     0x17fe CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+ .debug_info    0x000017fe     0x11c0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+ .debug_info    0x000029be       0xe1 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+ .debug_info    0x00002a9f      0x17f CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
+ .debug_info    0x00002c1e      0x27a CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+ .debug_info    0x00002e98      0x744 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+ .debug_info    0x000035dc      0x7eb CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+ .debug_info    0x00003dc7      0x5ea CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+ .debug_info    0x000043b1     0x1ba7 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
+ .debug_info    0x00005f58      0x977 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
+ .debug_info    0x000068cf      0xa6f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+ .debug_info    0x0000733e      0x6ee CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
+ .debug_info    0x00007a2c     0x208e CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+ .debug_info    0x00009aba     0x4c7c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+ .debug_info    0x0000e736     0x199b CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+ .debug_info    0x000100d1      0xd72 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+ .debug_info    0x00010e43       0x30 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
 
-.debug_abbrev   0x00000000     0x23f8
+.debug_abbrev   0x00000000     0x2408
  .debug_abbrev  0x00000000      0x313 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .debug_abbrev  0x00000313      0x1f5 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
  .debug_abbrev  0x00000508       0x7e CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
@@ -4285,10 +4287,10 @@ LOAD linker stubs
  .debug_abbrev  0x00001920      0x27f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
  .debug_abbrev  0x00001b9f      0x324 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
  .debug_abbrev  0x00001ec3      0x2db CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
- .debug_abbrev  0x0000219e      0x236 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
- .debug_abbrev  0x000023d4       0x24 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+ .debug_abbrev  0x0000219e      0x246 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+ .debug_abbrev  0x000023e4       0x24 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
 
-.debug_aranges  0x00000000      0xaa0
+.debug_aranges  0x00000000      0xaa8
  .debug_aranges
                 0x00000000       0x50 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .debug_aranges
@@ -4320,46 +4322,46 @@ LOAD linker stubs
  .debug_aranges
                 0x00000970       0xc8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
  .debug_aranges
-                0x00000a38       0x40 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x00000a38       0x48 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
  .debug_aranges
-                0x00000a78       0x28 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+                0x00000a80       0x28 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
 
 .debug_rnglists
-                0x00000000      0xa0f
+                0x00000000      0xa16
  .debug_rnglists
-                0x00000000       0x38 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                0x00000000       0x39 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x00000038       0x37 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+                0x00000039       0x37 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
  .debug_rnglists
-                0x0000006f       0x2b CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+                0x00000070       0x2b CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
  .debug_rnglists
-                0x0000009a       0x13 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
+                0x0000009b       0x13 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
  .debug_rnglists
-                0x000000ad       0x1a CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+                0x000000ae       0x1a CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
  .debug_rnglists
-                0x000000c7       0x97 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+                0x000000c8       0x97 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
  .debug_rnglists
-                0x0000015e       0x79 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+                0x0000015f       0x79 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
  .debug_rnglists
-                0x000001d7       0x3f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+                0x000001d8       0x3f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
  .debug_rnglists
-                0x00000216      0x17c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
+                0x00000217      0x17c CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
  .debug_rnglists
-                0x00000392       0x3e CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
+                0x00000393       0x3e CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
  .debug_rnglists
-                0x000003d0       0x6f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+                0x000003d1       0x6f CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
  .debug_rnglists
-                0x0000043f       0x66 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
+                0x00000440       0x66 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
  .debug_rnglists
-                0x000004a5      0x171 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+                0x000004a6      0x171 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
  .debug_rnglists
-                0x00000616      0x1e1 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+                0x00000617      0x1e1 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
  .debug_rnglists
-                0x000007f7      0x1d3 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+                0x000007f8      0x1d3 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
  .debug_rnglists
-                0x000009ca       0x2b CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x000009cb       0x31 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
  .debug_rnglists
-                0x000009f5       0x1a CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+                0x000009fc       0x1a CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
 
 .debug_macro    0x00000000    0x1aa1a
  .debug_macro   0x00000000      0x2c9 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
@@ -4449,100 +4451,100 @@ LOAD linker stubs
  .debug_macro   0x0001a898       0x4a CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
  .debug_macro   0x0001a8e2      0x138 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
 
-.debug_line     0x00000000    0x11dfc
- .debug_line    0x00000000      0xa9f CMakeFiles/IClicker.dir/Core/Src/main.c.obj
- .debug_line    0x00000a9f      0x86a CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
- .debug_line    0x00001309      0x738 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
- .debug_line    0x00001a41      0x316 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
- .debug_line    0x00001d57      0x793 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
- .debug_line    0x000024ea      0x9eb CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
- .debug_line    0x00002ed5      0xa62 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
- .debug_line    0x00003937      0xbaa CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
- .debug_line    0x000044e1     0x1c24 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
- .debug_line    0x00006105      0x945 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
- .debug_line    0x00006a4a     0x1200 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
- .debug_line    0x00007c4a      0xd66 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
- .debug_line    0x000089b0     0x2d54 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
- .debug_line    0x0000b704     0x4313 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
- .debug_line    0x0000fa17     0x1b48 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
- .debug_line    0x0001155f      0x810 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
- .debug_line    0x00011d6f       0x8d CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+.debug_line     0x00000000    0x11e5b
+ .debug_line    0x00000000      0xab7 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+ .debug_line    0x00000ab7      0x86a CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+ .debug_line    0x00001321      0x738 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+ .debug_line    0x00001a59      0x316 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
+ .debug_line    0x00001d6f      0x793 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+ .debug_line    0x00002502      0x9eb CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+ .debug_line    0x00002eed      0xa62 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+ .debug_line    0x0000394f      0xbaa CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+ .debug_line    0x000044f9     0x1c24 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
+ .debug_line    0x0000611d      0x945 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
+ .debug_line    0x00006a62     0x1200 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+ .debug_line    0x00007c62      0xd66 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
+ .debug_line    0x000089c8     0x2d54 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+ .debug_line    0x0000b71c     0x4313 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+ .debug_line    0x0000fa2f     0x1b48 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+ .debug_line    0x00011577      0x857 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+ .debug_line    0x00011dce       0x8d CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
 
-.debug_str      0x00000000    0x8f421
- .debug_str     0x00000000    0x8f421 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
-                              0x8bebe (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+.debug_str      0x00000000    0x8f44c
+ .debug_str     0x00000000    0x8f44c CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+                              0x8beb4 (size before relaxing)
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
                               0x889ea (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
                               0x87fc6 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
                                0x7080 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
                               0x87fce (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
                               0x88580 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
                               0x88363 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
                               0x88161 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
                               0x8888b (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
                               0x884c7 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
                               0x88415 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
                               0x883b8 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
                               0x8893e (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
                               0x88d32 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
                               0x883c8 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
-                              0x8c1f8 (size before relaxing)
- .debug_str     0x0008f421        0x0 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                              0x8c226 (size before relaxing)
+ .debug_str     0x0008f44c        0x0 CMakeFiles/IClicker.dir/cmake/startup_stm32f042x6.s.obj
                                  0xaa (size before relaxing)
 
-.debug_frame    0x00000000     0x1f7c
- .debug_frame   0x00000000       0xc0 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
- .debug_frame   0x000000c0       0xb0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
- .debug_frame   0x00000170       0x68 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
- .debug_frame   0x000001d8       0x28 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
- .debug_frame   0x00000200       0x38 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
- .debug_frame   0x00000238      0x1b0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
- .debug_frame   0x000003e8      0x144 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
- .debug_frame   0x0000052c       0xc0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
- .debug_frame   0x000005ec      0x350 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
- .debug_frame   0x0000093c       0xa8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
- .debug_frame   0x000009e4      0x138 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
- .debug_frame   0x00000b1c       0xfc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
- .debug_frame   0x00000c18      0x598 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
- .debug_frame   0x000011b0      0x620 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
- .debug_frame   0x000017d0      0x1b4 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
- .debug_frame   0x00001984       0x94 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
- .debug_frame   0x00001a18       0x50 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-snprintf.o)
- .debug_frame   0x00001a68      0x138 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-findfp.o)
- .debug_frame   0x00001ba0       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memset.o)
- .debug_frame   0x00001bc0       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-errno.o)
- .debug_frame   0x00001be0       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-init.o)
- .debug_frame   0x00001c0c       0xb0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lock.o)
- .debug_frame   0x00001cbc       0x74 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
- .debug_frame   0x00001d30       0x50 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)
- .debug_frame   0x00001d80       0x54 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
- .debug_frame   0x00001dd4       0x40 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)
- .debug_frame   0x00001e14       0x34 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reallocr.o)
- .debug_frame   0x00001e48       0x28 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memmove.o)
- .debug_frame   0x00001e70       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-sbrkr.o)
- .debug_frame   0x00001e9c       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reent.o)
- .debug_frame   0x00001ec8       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memchr-stub.o)
- .debug_frame   0x00001ee8       0x28 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memcpy-stub.o)
- .debug_frame   0x00001f10       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-freer.o)
- .debug_frame   0x00001f3c       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-msizer.o)
- .debug_frame   0x00001f5c       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+.debug_frame    0x00000000     0x1fa0
+ .debug_frame   0x00000000       0xc8 CMakeFiles/IClicker.dir/Core/Src/main.c.obj
+ .debug_frame   0x000000c8       0xb0 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
+ .debug_frame   0x00000178       0x68 CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_it.c.obj
+ .debug_frame   0x000001e0       0x28 CMakeFiles/IClicker.dir/Core/Src/sysmem.c.obj
+ .debug_frame   0x00000208       0x38 CMakeFiles/IClicker.dir/Core/Src/system_stm32f0xx.c.obj
+ .debug_frame   0x00000240      0x1b0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj
+ .debug_frame   0x000003f0      0x144 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj
+ .debug_frame   0x00000534       0xc0 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj
+ .debug_frame   0x000005f4      0x350 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd.c.obj
+ .debug_frame   0x00000944       0xa8 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pcd_ex.c.obj
+ .debug_frame   0x000009ec      0x138 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj
+ .debug_frame   0x00000b24       0xfc CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj
+ .debug_frame   0x00000c20      0x598 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_spi.c.obj
+ .debug_frame   0x000011b8      0x620 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj
+ .debug_frame   0x000017d8      0x1b4 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
+ .debug_frame   0x0000198c       0xb0 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+ .debug_frame   0x00001a3c       0x50 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-snprintf.o)
+ .debug_frame   0x00001a8c      0x138 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00001bc4       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x00001be4       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-errno.o)
+ .debug_frame   0x00001c04       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-init.o)
+ .debug_frame   0x00001c30       0xb0 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x00001ce0       0x74 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-svfprintf.o)
+ .debug_frame   0x00001d54       0x50 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00001da4       0x54 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_frame   0x00001df8       0x40 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00001e38       0x34 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reallocr.o)
+ .debug_frame   0x00001e6c       0x28 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memmove.o)
+ .debug_frame   0x00001e94       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00001ec0       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x00001eec       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memchr-stub.o)
+ .debug_frame   0x00001f0c       0x28 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x00001f34       0x2c /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00001f60       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-msizer.o)
+ .debug_frame   0x00001f80       0x20 /Applications/ArmGNUToolchain/15.2.rel1/arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
 
 .debug_loclists
-                0x00000000     0x726a
+                0x00000000     0x72d2
  .debug_loclists
                 0x00000000       0xca CMakeFiles/IClicker.dir/Core/Src/stm32f0xx_hal_msp.c.obj
  .debug_loclists
@@ -4570,7 +4572,7 @@ LOAD linker stubs
  .debug_loclists
                 0x00005e8b     0x1296 CMakeFiles/IClicker.dir/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_ll_usb.c.obj
  .debug_loclists
-                0x00007121      0x149 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
+                0x00007121      0x1b1 CMakeFiles/IClicker.dir/PROJECT/debug.cpp.obj
 
 .debug_line_str
                 0x00000000      0x160

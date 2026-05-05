@@ -104,24 +104,34 @@ int main(void)
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  uint8_t status;
-
+  uint8_t status = 0;
+  uint8_t config_val = 0;
   char msg[100];
+  
   while (1)
   {
-    HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_14);
-    HAL_Delay(100);
-
-    REG_Write(0x00, 0x01, &status);
-
-    int msg_length = snprintf(msg, sizeof(msg), "Status is 0x%02X\r\n", status);
-
-    if (msg_length > 0)
-    {
-        UART_Transmit(msg, msg_length);
-    }
-
-    HAL_Delay(100);
+      REG_Write(0x00, 0x0A, &status);  // PWR_UP=1, CRC enabled, PRIM_RX=0
+      HAL_Delay(5);
+      REG_Read(0x00, &config_val);
+  
+      int len = snprintf(msg, sizeof(msg),
+                         "Wrote 0x0A: STATUS=0x%02X CONFIG=0x%02X\r\n",
+                         status, config_val);
+      UART_Transmit(msg, len);
+  
+      HAL_Delay(1000);
+  
+      REG_Write(0x00, 0x0B, &status);  // PWR_UP=1, CRC enabled, PRIM_RX=1
+      HAL_Delay(5);
+      REG_Read(0x00, &config_val);
+  
+      len = snprintf(msg, sizeof(msg),
+                     "Wrote 0x0B: STATUS=0x%02X CONFIG=0x%02X\r\n",
+                     status, config_val);
+      UART_Transmit(msg, len);
+  
+      HAL_Delay(1000);
+  
 
 
     /* USER CODE END WHILE */
@@ -193,7 +203,7 @@ static void MX_SPI1_Init(void)
   hspi1.Instance = SPI1;
   hspi1.Init.Mode = SPI_MODE_MASTER;
   hspi1.Init.Direction = SPI_DIRECTION_2LINES;
-  hspi1.Init.DataSize = SPI_DATASIZE_4BIT;
+  hspi1.Init.DataSize = SPI_DATASIZE_8BIT;
   hspi1.Init.CLKPolarity = SPI_POLARITY_LOW;
   hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;
   hspi1.Init.NSS = SPI_NSS_SOFT;
@@ -230,7 +240,7 @@ static void MX_USART1_UART_Init(void)
 
   /* USER CODE END USART1_Init 1 */
   huart1.Instance = USART1;
-  huart1.Init.BaudRate = 38400;
+  huart1.Init.BaudRate = 9600;
   huart1.Init.WordLength = UART_WORDLENGTH_8B;
   huart1.Init.StopBits = UART_STOPBITS_1;
   huart1.Init.Parity = UART_PARITY_NONE;
@@ -298,7 +308,10 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOB_CLK_ENABLE();
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOB, SPI1_CSN_Pin|CE_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(SPI1_CSN_GPIO_Port, SPI1_CSN_Pin, GPIO_PIN_SET);
+
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(CE_GPIO_Port, CE_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(LED_GPIO_Port, LED_Pin, GPIO_PIN_RESET);
