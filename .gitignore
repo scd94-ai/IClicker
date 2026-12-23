@@ -1,0 +1,6 @@
+# Out-of-source CMake builds, host tests and local editor settings
+/build/
+/cmake-build-*/
+CMakeUserPresets.json
+.cache/
+.DS_Store

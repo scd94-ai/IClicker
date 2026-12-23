@@ -21,8 +21,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "debug.h"
-#include <stdio.h>
+#include "bringup.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -99,44 +98,18 @@ int main(void)
   MX_USART1_UART_Init();
   MX_USB_PCD_Init();
   /* USER CODE BEGIN 2 */
-
+  Bringup_Init(HAL_GetTick(), ICLICKER_ROLE);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  uint8_t status = 0;
-  uint8_t config_val = 0;
-  char msg[100];
-  
   while (1)
   {
-      REG_Write(0x00, 0x0A, &status);  // PWR_UP=1, CRC enabled, PRIM_RX=0
-      HAL_Delay(5);
-      REG_Read(0x00, &config_val);
-  
-      int len = snprintf(msg, sizeof(msg),
-                         "Wrote 0x0A: STATUS=0x%02X CONFIG=0x%02X\r\n",
-                         status, config_val);
-      UART_Transmit(msg, len);
-  
-      HAL_Delay(1000);
-  
-      REG_Write(0x00, 0x0B, &status);  // PWR_UP=1, CRC enabled, PRIM_RX=1
-      HAL_Delay(5);
-      REG_Read(0x00, &config_val);
-  
-      len = snprintf(msg, sizeof(msg),
-                     "Wrote 0x0B: STATUS=0x%02X CONFIG=0x%02X\r\n",
-                     status, config_val);
-      UART_Transmit(msg, len);
-  
-      HAL_Delay(1000);
-  
-
-
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    // Keep button sampling active during radio settling and serial output.
+    Bringup_Poll(HAL_GetTick());
   }
   /* USER CODE END 3 */
 }
