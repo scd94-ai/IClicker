@@ -98,7 +98,7 @@ int main(void)
   MX_USART1_UART_Init();
   MX_USB_PCD_Init();
   /* USER CODE BEGIN 2 */
-  Bringup_Init(HAL_GetTick());
+  Bringup_Init(HAL_GetTick(), ICLICKER_ROLE);
   /* USER CODE END 2 */
 
   /* Infinite loop */

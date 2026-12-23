@@ -25,15 +25,28 @@ jobs:
       - name: Build and check firmware images
         shell: bash
         run: |
-          for mode in Debug Release; do
-            cmake --preset "$mode"
-            cmake --build --preset "$mode" | tee "build/$mode/build.log"
-            {
-              echo "### $mode memory usage"
-              echo '```text'
-              grep -E 'Memory region|RAM:|FLASH:' "build/$mode/build.log"
-              echo '```'
-            } >> "$GITHUB_STEP_SUMMARY"
-            test -s "build/$mode/IClicker.hex"
-            test -s "build/$mode/IClicker.bin"
+          mkdir -p images
+          for role in DIAGNOSTIC TX RX; do
+            for mode in Debug Release; do
+              dir="build/$role-$mode"
+              cmake --preset "$mode" -B "$dir" -DICLICKER_ROLE="$role"
+              cmake --build "$dir" | tee "$dir/build.log"
+              {
+                echo "### $role $mode memory usage"
+                echo '```text'
+                grep -E 'Memory region|RAM:|FLASH:' "$dir/build.log"
+                echo '```'
+              } >> "$GITHUB_STEP_SUMMARY"
+              test -s "$dir/IClicker.hex"
+              test -s "$dir/IClicker.bin"
+              if [[ "$mode" == Release ]]; then
+                cp "$dir/IClicker.hex" "images/IClicker-$role.hex"
+              fi
+            done
           done
+      - name: Collect release images for bench testing
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: IClicker-STM32F042
+          path: images/*.hex
+          if-no-files-found: error

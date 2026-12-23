@@ -53,7 +53,7 @@ static void start(uint32_t now)
     serial.ISR = UART_FLAG_TXE;
     spi_result = HAL_OK;
     reply = 0x0A;
-    Bringup_Init(now);
+    Bringup_Init(now, ROLE_DIAGNOSTIC);
 }
 
 static void poll_at(uint32_t now)

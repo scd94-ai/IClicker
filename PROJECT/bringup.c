@@ -1,5 +1,7 @@
 #include "bringup.h"
 #include "debug.h"
+#include "radio.h"
+#include <stdarg.h>
 #include <stdbool.h>
 #include <stdio.h>
 #include <string.h>
@@ -27,6 +29,7 @@ typedef struct {
     bool pressed;
 } Button;
 
+static BoardRole role;
 static Button buttons[BUTTON_COUNT];
 static uint32_t last_probe_ms;
 static uint32_t probe_count;
@@ -58,6 +61,17 @@ static void queue_line(const char *line, int length)
     }
 }
 
+static void log_message(const char *format, ...)
+{
+    char line[112];
+    va_list args;
+    va_start(args, format);
+    const int length = vsnprintf(line, sizeof line, format, args);
+    va_end(args);
+    if (length > 0 && (size_t)length < sizeof line) queue_line(line, length);
+    else ++log_queue.dropped;
+}
+
 static void drain_uart(void)
 {
     if (log_queue.used && __HAL_UART_GET_FLAG(&huart1, UART_FLAG_TXE)) {
@@ -79,34 +93,30 @@ static void scan_buttons(uint32_t now)
         } else if (high != b->pressed && now - b->changed_ms >= DEBOUNCE_MS) {
             // Debounce both edges independently. Holding a key emits no repeats.
             b->pressed = high;
-            char line[32];
-            int n = snprintf(line, sizeof line, "button=%c state=%s\r\n",
-                             'A' + (int)i, high ? "down" : "up");
-            if (n > 0 && (size_t)n < sizeof line) queue_line(line, n);
-            else ++log_queue.dropped;
+            const char key = (char)('A' + i);
+            if (role == ROLE_TX) {
+                if (high && !Radio_Queue(key)) log_message("TX busy button=%c\r\n", key);
+            } else {
+                log_message("button=%c state=%s\r\n", key, high ? "down" : "up");
+            }
         }
     }
 }
 
 static void report_probe(const char *result, int actual)
 {
-    char line[112];
     if (actual != expected) ++failures;
-    int n;
     if (actual >= 0) {
-        n = snprintf(line, sizeof line,
-                     "probe=%lu %s write=%02X read=%02X status=%02X fail=%lu drop=%u\r\n",
+        log_message("probe=%lu %s write=%02X read=%02X status=%02X fail=%lu drop=%u\r\n",
                      (unsigned long)probe_count, result, (unsigned)expected,
                      (unsigned)actual, (unsigned)radio_status, (unsigned long)failures,
                      log_queue.dropped);
     } else {
         // Do not present stale receive bytes as measurements after an SPI error.
-        n = snprintf(line, sizeof line, "probe=%lu %s fail=%lu drop=%u\r\n",
+        log_message("probe=%lu %s fail=%lu drop=%u\r\n",
                      (unsigned long)probe_count, result, (unsigned long)failures,
                      log_queue.dropped);
     }
-    if (n > 0 && (size_t)n < sizeof line) queue_line(line, n);
-    else ++log_queue.dropped;
 }
 
 static void probe_radio(uint32_t now)
@@ -137,8 +147,39 @@ static void probe_radio(uint32_t now)
     reading_back = true;
 }
 
-void Bringup_Init(uint32_t now_ms)
+static void report_radio(RadioEvent event)
 {
+    switch (event.result) {
+    case RADIO_IDLE:
+        return;
+    case RADIO_READY:
+        log_message("%s ready\r\n", role == ROLE_TX ? "TX" : "RX");
+        break;
+    case RADIO_ACK:
+    case RADIO_NO_ACK:
+        log_message("TX seq=%u button=%c %s retries=%u drop=%u\r\n",
+                    (unsigned)event.sequence, event.button,
+                    event.result == RADIO_ACK ? "ACK" : "NO_ACK",
+                    (unsigned)event.retries, log_queue.dropped);
+        break;
+    case RADIO_RECEIVED:
+        log_message("RX seq=%u button=%c drop=%u\r\n",
+                    (unsigned)event.sequence, event.button, log_queue.dropped);
+        break;
+    case RADIO_INVALID:
+        log_message("RX invalid frame\r\n");
+        break;
+    case RADIO_FAULT:
+    case RADIO_TIMEOUT:
+        log_message("radio %s, resetting\r\n",
+                    event.result == RADIO_FAULT ? "fault" : "timeout");
+        break;
+    }
+}
+
+void Bringup_Init(uint32_t now_ms, BoardRole board_role)
+{
+    role = board_role;
     GPIO_InitTypeDef input = {0};
     for (unsigned i = 0; i < BUTTON_COUNT; ++i) input.Pin |= pins[i];
     input.Mode = GPIO_MODE_INPUT;
@@ -150,11 +191,14 @@ void Bringup_Init(uint32_t now_ms)
     last_probe_ms = now_ms;
     probe_count = failures = 0;
     reading_back = false;
+    if (role != ROLE_DIAGNOSTIC) Radio_Init(now_ms, role == ROLE_RX);
 }
 
 void Bringup_Poll(uint32_t now_ms)
 {
     drain_uart();
-    scan_buttons(now_ms);
-    probe_radio(now_ms);
+    if (role != ROLE_RX) scan_buttons(now_ms);
+    // Only the diagnostic build may overwrite CONFIG during normal operation.
+    if (role == ROLE_DIAGNOSTIC) probe_radio(now_ms);
+    else report_radio(Radio_Poll(now_ms));
 }

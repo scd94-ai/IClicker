@@ -5,6 +5,12 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 project(IClicker LANGUAGES C CXX ASM)
 set(PROJECT_DIR ${CMAKE_CURRENT_SOURCE_DIR}/PROJECT)
 
+set(ICLICKER_ROLE "DIAGNOSTIC" CACHE STRING "Board role: DIAGNOSTIC, TX or RX")
+set_property(CACHE ICLICKER_ROLE PROPERTY STRINGS DIAGNOSTIC TX RX)
+if(NOT ICLICKER_ROLE MATCHES "^(DIAGNOSTIC|TX|RX)$")
+    message(FATAL_ERROR "ICLICKER_ROLE must be DIAGNOSTIC, TX or RX")
+endif()
+
 set(MCU_FAMILY STM32F0xx)
 set(MCU_MODEL STM32F042x6)
 set(CPU_PARAMETERS -mcpu=cortex-m0 -mthumb)
@@ -39,6 +45,7 @@ file(GLOB_RECURSE STM32CUBEMX_SOURCES CONFIGURE_DEPENDS
 
 # Keep the firmware source list explicit so host-only tests stay out of flash.
 set(PROJECT_SOURCES
+    ${PROJECT_DIR}/radio.c
     ${PROJECT_DIR}/bringup.c
     ${PROJECT_DIR}/debug.cpp)
 
@@ -51,6 +58,7 @@ add_executable(${EXECUTABLE}
 # Embedded macros(defines)
 target_compile_definitions(${EXECUTABLE} PRIVATE
     ${MCU_MODEL}
+    ICLICKER_ROLE=ROLE_${ICLICKER_ROLE}
     USE_HAL_DRIVER)
 
 # Add header directories (AFTER add_executable !!)

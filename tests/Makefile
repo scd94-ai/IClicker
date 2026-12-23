@@ -1,19 +1,19 @@
 BUILD := ../build/host
 CPPFLAGS += -Ifakes -I../Core/Inc -I../PROJECT
 WARN := -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror
-OBJS := $(BUILD)/test_bringup.o $(BUILD)/bringup.o $(BUILD)/debug.o
+COMMON := $(BUILD)/bringup.o $(BUILD)/debug.o $(BUILD)/radio.o
+TESTS := $(BUILD)/test_bringup $(BUILD)/test_radio
 
 .PHONY: test
-test: $(BUILD)/test_bringup
-	$<
+test: $(TESTS)
+	$(BUILD)/test_bringup
+	$(BUILD)/test_radio
 
-$(BUILD)/test_bringup: $(OBJS)
+$(TESTS): %: %.o $(COMMON)
 	$(CXX) $(LDFLAGS) $^ -o $@
 
+vpath %.c ../PROJECT
 $(BUILD)/%.o: %.c | $(BUILD)
-	$(CC) $(CPPFLAGS) $(CFLAGS) $(WARN) -std=c11 -MMD -MP -c $< -o $@
-
-$(BUILD)/bringup.o: ../PROJECT/bringup.c | $(BUILD)
 	$(CC) $(CPPFLAGS) $(CFLAGS) $(WARN) -std=c11 -MMD -MP -c $< -o $@
 
 $(BUILD)/debug.o: ../PROJECT/debug.cpp | $(BUILD)
@@ -22,4 +22,4 @@ $(BUILD)/debug.o: ../PROJECT/debug.cpp | $(BUILD)
 $(BUILD):
 	mkdir -p $@
 
--include $(OBJS:.o=.d)
+-include $(COMMON:.o=.d) $(addsuffix .d,$(TESTS))
