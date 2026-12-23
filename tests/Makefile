@@ -1,6 +1,6 @@
 BUILD := ../build/host
 CPPFLAGS += -Ifakes -I../Core/Inc -I../PROJECT
-WARN := -Wall -Wextra -Wpedantic -Werror
+WARN := -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror
 OBJS := $(BUILD)/test_bringup.o $(BUILD)/bringup.o $(BUILD)/debug.o
 
 .PHONY: test

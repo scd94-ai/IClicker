@@ -46,7 +46,8 @@ HAL_StatusTypeDef HAL_SPI_TransmitReceive(SPI_HandleTypeDef *spi, uint8_t *data,
 
 static void start(uint32_t now)
 {
-    transfers = used = 0;
+    transfers = 0;
+    used = 0;
     output[0] = '\0';
     port_b.IDR = 0;
     serial.ISR = UART_FLAG_TXE;
@@ -144,6 +145,24 @@ static void test_buttons(void)
                   "button=C state=down\r\nbutton=E state=down\r\n") == 0);
 }
 
+static void test_button_mapping(void)
+{
+    // Each physical pin must produce the matching label, including a press
+    // that starts before the CONFIG write and settles during readback.
+    const uint16_t inputs[] = {GPIO_PIN_6, GPIO_PIN_7, GPIO_PIN_3, GPIO_PIN_4, GPIO_PIN_5};
+    for (unsigned i = 0; i < sizeof inputs / sizeof inputs[0]; ++i) {
+        start(0);
+        port_b.IDR = inputs[i];
+        poll_at(92);
+        poll_at(110);
+        poll_at(112);
+        drain(115);
+        char expected[] = "button=A state=down\r\nprobe=1 OK write=0A read=0A status=0E fail=0 drop=0\r\n";
+        expected[7] = (char)('A' + i);
+        assert(strcmp(output, expected) == 0);
+    }
+}
+
 static void test_uart_backpressure(void)
 {
     start(0);
@@ -168,6 +187,7 @@ int main(void)
     test_registers();
     test_probe();
     test_buttons();
+    test_button_mapping();
     test_uart_backpressure();
     puts("PASS: SPI framing, CONFIG probes, buttons, UART backpressure");
     return 0;
