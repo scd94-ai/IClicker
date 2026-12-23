@@ -40,14 +40,14 @@ The [host harness](tests/test_bringup.c) runs the same C application and C++ SPI
 
 ## Build firmware
 
-Use CMake 3.21+, Ninja and the Arm GNU Toolchain with `arm-none-eabi-gcc`, `arm-none-eabi-g++`, binutils, newlib-nano and the target C++ libraries on your PATH. The STM32F0 HAL and CMSIS sources are included.
+Use CMake 3.21+, Ninja and the Arm GNU Toolchain with newlib-nano and the target C++ libraries. Put `arm-none-eabi-gcc`, `arm-none-eabi-g++` and the Arm binutils on your PATH. The STM32F0 HAL and CMSIS sources are included.
 
 ```sh
 cmake --preset Debug
 cmake --build --preset Debug
 ```
 
-Use `Release` in both commands for a size-optimized build. Each preset writes its own build directory, including `IClicker.hex`, `IClicker.bin` and a linker map. The [linker script](cmake/STM32F042XX_FLASH.ld) targets 32 KiB flash and 6 KiB RAM.
+Use `Release` in both commands for a size-optimized build. Each preset writes its own build directory, including `IClicker.elf`, `IClicker.hex`, `IClicker.bin` and a linker map. The [linker script](cmake/STM32F042XX_FLASH.ld) targets 32 KiB flash and 6 KiB RAM.
 
 ## Bench procedure
 

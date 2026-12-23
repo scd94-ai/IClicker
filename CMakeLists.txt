@@ -21,13 +21,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS ON)
 
 # Headers
-set(CUBEMX_INCLUDE_DIRECTORIES
-    ${CMAKE_CURRENT_SOURCE_DIR}/Core/Inc
+set(VENDOR_INCLUDE_DIRECTORIES
     ${CMAKE_CURRENT_SOURCE_DIR}/Drivers/${MCU_FAMILY}_HAL_Driver/Inc
     ${CMAKE_CURRENT_SOURCE_DIR}/Drivers/${MCU_FAMILY}_HAL_Driver/Inc/Legacy
     ${CMAKE_CURRENT_SOURCE_DIR}/Drivers/CMSIS/Device/ST/${MCU_FAMILY}/Include
     ${CMAKE_CURRENT_SOURCE_DIR}/Drivers/CMSIS/Include)
 set(PROJECT_INCLUDE_DIRECTORIES
+    ${CMAKE_CURRENT_SOURCE_DIR}/Core/Inc
     ${CMAKE_CURRENT_SOURCE_DIR}
     ${PROJECT_DIR})
 
@@ -55,8 +55,10 @@ target_compile_definitions(${EXECUTABLE} PRIVATE
 
 # Add header directories (AFTER add_executable !!)
 target_include_directories(${EXECUTABLE} PRIVATE
-    ${CUBEMX_INCLUDE_DIRECTORIES}
     ${PROJECT_INCLUDE_DIRECTORIES})
+# ST's C headers use C-style casts. Keep strict C++ warnings for project code.
+target_include_directories(${EXECUTABLE} SYSTEM PRIVATE
+    ${VENDOR_INCLUDE_DIRECTORIES})
 
 # Compiler and linker options
 target_compile_options(${EXECUTABLE} PRIVATE
