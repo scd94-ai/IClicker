@@ -4,12 +4,14 @@
 
 I designed a four-layer handheld remote around an **STM32F042C6T6** and an **nRF24L01**. The PCB puts the radio and printed antenna at the top, five answer buttons down the center, and the MCU and USB-C power input at the bottom. A UART header and exposed SPI test points let me check the digital interfaces on the bench.
 
-This repository contains **board bring-up firmware**. It answers two questions on a single board, without a second radio:
+**Hardware test.** I successfully tested over-the-air transmission with the nRF24L01 on the assembled board. The firmware for that test is separate from the diagnostic build in this repository.
+
+**Single-board diagnostics.** With just the remote and a serial terminal, you can check two things:
 
 - Does each button produce exactly one press and release?
 - Can the STM32 write the radio's CONFIG register and read back both values?
 
-The firmware keeps CE low throughout this test. A passing probe verifies register communication only. Over-the-air packet exchange and compatibility with classroom receivers are outside this build.
+The diagnostic build holds CE low, so it sends no radio packets. An `OK` line confirms the STM32 read back the expected CONFIG value over SPI.
 
 [Run the tests](#run-the-tests) · [Build firmware](#build-firmware) · [Bench procedure](#bench-procedure) · [Full board render](docs/board.webp)
 
