@@ -1,40 +1,40 @@
-
-#include "main.h"
 #include "debug.h"
-#include <stdio.h> 
 
-void CSN_Reset(){HAL_GPIO_WritePin(SPI1_CSN_GPIO_Port,SPI1_CSN_Pin,GPIO_PIN_RESET);}
-void CSN_Set(){HAL_GPIO_WritePin(SPI1_CSN_GPIO_Port,SPI1_CSN_Pin,GPIO_PIN_SET);}
+namespace {
+constexpr uint8_t address_mask = 0x1F;
+constexpr uint8_t write_register = 0x20;
+constexpr uint8_t dummy = 0xFF;
+// Two bytes take about 11 us at 1.5 MHz. Bound stalls on a failed bus.
+constexpr uint32_t timeout_ms = 2;
 
+HAL_StatusTypeDef transfer(uint8_t command, uint8_t data, uint8_t *rx)
+{
+    uint8_t tx[] = {command, data};
+    // CSN frames both bytes as one command. Release it even on timeout.
+    HAL_GPIO_WritePin(SPI1_CSN_GPIO_Port, SPI1_CSN_Pin, GPIO_PIN_RESET);
+    const auto result = HAL_SPI_TransmitReceive(&hspi1, tx, rx, sizeof(tx), timeout_ms);
+    HAL_GPIO_WritePin(SPI1_CSN_GPIO_Port, SPI1_CSN_Pin, GPIO_PIN_SET);
+    return result;
+}
+} // namespace
 
-void SPI_TransmitReceive(uint8_t send_buff[],uint8_t receive_buff[], int length)
-{ 
-    CSN_Reset();
-    HAL_Delay(1);
-    HAL_SPI_TransmitReceive(&hspi1,send_buff,receive_buff, length,100);
-    HAL_Delay(1);
-    CSN_Set();
+HAL_StatusTypeDef REG_Write(uint8_t reg, uint8_t value, uint8_t *status)
+{
+    if (!status || reg > address_mask) return HAL_ERROR;
+
+    uint8_t rx[2];
+    const auto result = transfer(write_register | reg, value, rx);
+    if (result == HAL_OK) *status = rx[0];
+    return result;
 }
 
-void REG_Write(uint8_t reg, uint8_t val, uint8_t* status){
-    uint8_t reg_masked = (reg&0x1F);
-    uint8_t write_command = (0x20 | reg_masked);
-    uint8_t send_buff[] = {write_command,val};
-    uint8_t receive_buff[2];
-    SPI_TransmitReceive(send_buff,receive_buff,sizeof(send_buff));
-    *status = receive_buff[0];
-}
-void REG_Read(uint8_t reg, uint8_t* reg_val){
-    uint8_t read_command = (reg&0x1F);
-    uint8_t dummy = 0xFF;
-    uint8_t send_buff[] = {read_command,dummy};
-    uint8_t receive_buff[2];
-    SPI_TransmitReceive(send_buff,receive_buff,2);
-    *reg_val = receive_buff[1];
-}
+HAL_StatusTypeDef REG_Read(uint8_t reg, uint8_t *value)
+{
+    if (!value || reg > address_mask) return HAL_ERROR;
 
-
-void UART_Transmit(char send_buff[],int length){
-    HAL_UART_Transmit(&huart1,(uint8_t *)send_buff,length,100);
+    // The command clocks out STATUS. The dummy byte clocks out register data.
+    uint8_t rx[2];
+    const auto result = transfer(reg, dummy, rx);
+    if (result == HAL_OK) *value = rx[1];
+    return result;
 }
-
