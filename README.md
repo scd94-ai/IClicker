@@ -6,7 +6,7 @@ I designed a four-layer handheld remote around an **STM32F042C6T6** and an **nRF
 
 Press A–E on one board and watch the other board log the button and sequence number over UART. The sender reports whether the radio received an acknowledgment and how many retries it took.
 
-**Hardware history.** I successfully tested over-the-air transmission on the assembled board with earlier firmware. This repository implements a new two-board demo. Its packet handling has been tested in simulation, and a physical test of this version is still pending.
+**Hardware validation (December 2026).** Successfully tested over-the-air wireless communication on the assembled hardware, including a subsequent bench test of the updated firmware. Both host test suites and all six STM32 firmware build configurations also passed. Detailed RF range, packet-loss and fault-recovery measurements are not yet documented.
 
 [Two-board demo](#two-board-radio-demo) · [Host tests](#run-the-tests) · [Build firmware](#build-firmware) · [Full board render](docs/board.webp)
 
