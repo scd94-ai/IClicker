@@ -1,0 +1,32 @@
+name: Firmware checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run host tests
+        run: make -C tests test
+      - name: Install Arm GNU toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ninja-build gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+      - name: Build and check firmware images
+        run: |
+          for mode in Debug Release; do
+            cmake --preset "$mode"
+            cmake --build --preset "$mode"
+            test -s "build/$mode/IClicker.hex"
+            test -s "build/$mode/IClicker.bin"
+          done
